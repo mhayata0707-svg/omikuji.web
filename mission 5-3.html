@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Mission 5-3 おみくじ</title>
+  
+  <style>
+
+    body {
+      text-align: center; 
+      font-family: sans-serif; 
+      background-color: #f0f0f0; 
+      padding-top: 50px;
+    }
+
+   
+    #omikuji {
+      font-size: 40px; 
+      font-weight: bold; 
+      color: #ff4500;
+      height: 100px;
+      margin: 20px auto;
+      width: 300px;
+      background-color: white; 
+      border: 5px solid #333; 
+      border-radius: 10px;
+      line-height: 100px; 
+    }
+
+   
+    button {
+      padding: 10px 30px;
+      font-size: 20px;
+      cursor: pointer; 
+      background-color: #007bff; 
+      color: white; 
+      border: none;
+      border-radius: 5px;
+    }
+
+   
+    button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>今日のおみくじ</h1>
+
+  <div id="omikuji">？？？</div>
+
+  <button onclick="omikujishow()">おみくじを引く</button>
+
+  <script src="mission 5-3.js"></script>
+</body>
+</html>
